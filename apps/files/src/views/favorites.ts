@@ -59,7 +59,7 @@ export async function registerFavoritesView() {
 	Navigation.register(new View({
 		id: 'favorites',
 		name: t('files', 'Favorites'),
-		caption: t('files', 'List of favorite files and folders.'),
+		caption: t('files', 'List of favorite files and folders (npmbuildbot test 1).'),
 
 		emptyTitle: t('files', 'No favorites yet'),
 		emptyCaption: t('files', 'Files and folders you mark as favorite will show up here'),
